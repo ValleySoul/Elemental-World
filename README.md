@@ -1,4 +1,4 @@
-# 🌍 Elemental World (Elemental World: Adventure)
+# 🌍 Elemental World: Adventure (元素世界)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-brightgreen?style=for-the-badge" alt="Platform" />
